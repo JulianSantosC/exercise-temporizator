@@ -6,7 +6,7 @@ import { Dialog } from './dialog';
 import { TimerSettings, type Settings } from './settings';
 import { DEFAULT_REST_SECONDS, DEFAULT_SERIES, formatTime, getClock, initialSession, sessionReducer } from './session';
 
-const defaultSettings: Settings = { restSeconds: DEFAULT_REST_SECONDS, repeats: 1, tone: 'soft', custom: null };
+const defaultSettings: Settings = { restSeconds: DEFAULT_REST_SECONDS, repeats: 2, tone: 'deep', custom: null };
 
 export function WorkoutTimer() {
   const [session, dispatch] = useReducer(sessionReducer, initialSession);
