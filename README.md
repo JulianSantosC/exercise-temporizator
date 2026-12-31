@@ -3,7 +3,7 @@
 Temporizador personal para descansar entre series de ejercicio. Empieza un entrenamiento, ingresa cuántas series harás e inicia el temporizador cada vez que termines una serie.
 
 - Duración inicial de 3 minutos, con pausa, reanudación y reinicio.
-- Un aviso suave por defecto. En Ajustes puedes elegir otros tonos, repetir el aviso de 1 a 5 veces o cargar un audio de hasta 3 segundos y 10 MB.
+- Dos avisos con el tono Pulso grave por defecto. En Ajustes puedes elegir otros tonos, repetir el aviso de 1 a 5 veces o cargar un audio de hasta 3 segundos y 10 MB.
 - Con 9 series, la página pregunta si terminaste al completar el octavo descanso. También puedes finalizar en cualquier momento.
 - El resumen incluye el tiempo total y los intervalos desde cada aviso hasta el siguiente inicio o el fin del entrenamiento. La sesión se cierra al cumplirse una hora desde la última interacción con el entrenamiento.
 
